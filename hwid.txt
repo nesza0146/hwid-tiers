@@ -1,1 +1,6 @@
-
+# TierQueue license whitelist
+# Format: username = HWID_SHA256 time=7d|30d|lifetime starts=RFC3339
+# The starts= value is required for 7d/30d and other timed plans.
+# Add actual license entries below (remove the # from each entry).
+# example_30d = 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef time=30d starts=2026-11-30T00:00:00Z
+# example_lifetime = 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef time=lifetime
