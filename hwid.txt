@@ -5,6 +5,5 @@
 # example_30d = 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef time=30d starts=2026-11-30T00:00:00Z
 # example_lifetime = 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef time=lifetime
 
-nesza = 814ebf76cd22f80b17a124d5c62730fa454d1a575ad1476a6044e540dd4fa6a9 time=lifetime
 nesza = 2e6b87ea04ab72ef7df15deb5eb43bf5ba9caf5141637a486b3f403438778a0c time=lifetime
 zawor = 9063346911b6d0456030483a361f1fba46144fdb66712a41ec4adddc37cb2c2e time=lifetime starts=2026-11-30T00:00:00Z
